@@ -1,18 +1,19 @@
 {
-  "versao": "1.0.1",
+  "versao": "1.0.2",
   "minima": "1.0.0",
-  "publicada": "2026-12-09",
+  "publicada": "2026-12-12",
   "novidades": [
-    "Primeira atualização automática."
+    "A versão do app aparece abaixo do nome, no canto superior esquerdo.",
+    "As próximas atualizações serão avisadas numa janela, com o que mudou."
   ],
   "macos": {
-    "url": "https://github.com/elgtonlucena/agendaoradores-atualizacoes/releases/download/v1.0.1/Agenda-de-Oradores-1.0.1-macos.zip",
-    "tamanho": 24975711,
-    "sha256": "feae1ef09cecf25e3cbfba94c81524cdc825f2982a1ed65a85b2c3800f89ac6b"
+    "url": "https://github.com/elgtonlucena/agendaoradores-atualizacoes/releases/download/v1.0.2/Agenda-de-Oradores-1.0.2-macos.zip",
+    "tamanho": 24976796,
+    "sha256": "85f574604d06692c7cfb2be00af6eed6548aa42c7128066da020c187f6569656"
   },
   "windows": {
-    "url": "https://github.com/elgtonlucena/agendaoradores-atualizacoes/releases/download/v1.0.1/Agenda-de-Oradores-1.0.1-windows-setup.exe",
-    "tamanho": 15657592,
-    "sha256": "69f2ca52c93b77412135cad01c115ad68860c96b7b1916c53ce274e59fc8f6c8"
+    "url": "https://github.com/elgtonlucena/agendaoradores-atualizacoes/releases/download/v1.0.2/Agenda-de-Oradores-1.0.2-windows-setup.exe",
+    "tamanho": 15659486,
+    "sha256": "66d898bfcff88c384019013cbb630de0703467002b6a500498da01b8141d9a80"
   }
 }
